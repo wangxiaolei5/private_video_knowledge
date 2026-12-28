@@ -1,0 +1,33 @@
+{
+  "series": "一日一庄子",
+  "account": "",
+  "episodes": [
+    {
+      "no": 1,
+      "title": "喊了两声，熟人没理你。你还会喊第三声吗？｜一日一庄子 01",
+      "description": "见到熟人，你连喊两声，连卖水果的大爷都回头了，偏偏他还往前走。\n\n这时候，你心里冒出来的第一句话是什么？\n\n今天读《庄子·山木》里的空船之喻，听听船上的第三声和街头的第三声。\n\n#一日一庄子 #庄子寓言 #空船之喻 #水墨动画",
+      "declaration": null,
+      "video": "D:\\wxl\\视频分析\\一日一庄子\\01 空船之喻·第三声\\成片\\01 空船之喻.mp4",
+      "video_sha256": "d388b9f1acde45de01d5617b49f7d1388ebfd68999f6c07e855ba11e13eef526",
+      "seconds": 129.0,
+      "size": [
+        1080,
+        1920
+      ],
+      "audio": true,
+      "horizontal": "D:\\wxl\\视频分析\\一日一庄子\\01 空船之喻·第三声\\成片\\01 空船之喻.jpg",
+      "horizontal_sha256": "71964bb8ac4453980cc74a7035b4a0ad28bf7f9bd539df7a6a6e498a4ee17fab",
+      "horizontal_size": [
+        1920,
+        1080
+      ],
+      "vertical": "D:\\wxl\\视频分析\\一日一庄子\\01 空船之喻·第三声\\成片\\分集竖封面 3比4\\01 空船之喻.jpg",
+      "vertical_sha256": "a21c7b11870696d3e59cebea65fc8c4368eb69e46eadaadf99f4a4200717ddbb",
+      "vertical_size": [
+        1080,
+        1440
+      ]
+    }
+  ],
+  "warnings": []
+}

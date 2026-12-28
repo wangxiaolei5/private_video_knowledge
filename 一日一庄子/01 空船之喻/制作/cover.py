@@ -1,0 +1,42 @@
+from film import *
+import json
+vert=out/'分集竖封面 3比4';vert.mkdir(exist_ok=True)
+def page(im,p):
+ Image.fromarray(im).save(p,quality=97,subsampling=0)
+a=shotbase(0,1.17,29)
+barge(a,1,546,1185,.992,1.21);reeds(a,2,-1,1552)
+veil(a,824,493,350,527,'fcf2dc',.83)
+posterTitle(a,812,476,1.02)
+cv2.addWeighted(a,1,grain,.87,-128*.87,a)
+page(a[:1440],vert/'01 空船之喻.jpg')
+b=shotbase(5,2.22,50)
+barge(b,1,525,1189,.82,3)
+reeds(b,4,1,1660)
+veil(b,503,479,633,460,'faf3df',.72)
+text(b,'一日一庄子',522,457,163,'193b3a','brush',600,5)
+text(b,'水墨讲读',501,619,46,'2b4743','serif',630,26)
+seal(b,924,550,'寓言',42)
+cv2.addWeighted(b,1,grain,.87,-128*.87,b)
+b=b[235:1315]
+page(b,out/'一日一庄子·合集.jpg')
+# Panoramic arrangement, with a separate left text area.
+w,h=1920,1080
+c=shotbase(0,1.56,190)
+im=cv2.resize(c[288:1582],(w,h))
+veil2=np.exp(-np.maximum(0,(np.arange(w)-125)/567)**2.15)
+mask=np.interp(np.arange(w),[0,634,846,1173,1919],[1,1,.8,.07,0]).astype('f')
+mask=cv2.GaussianBlur(mask[None,:],(119,1),26).reshape(-1)
+im=rgb(im*(1-mask[None,:,None])+mask[None,:,None]*np.array([246,237,212]))
+barge(im,1,1393,756,1.26,2.41)
+for j in range(5):bird(im,1085+j*67,124+33*sin(j*.7),1.45-.09*j,j*.7+1,'233a37')
+text(im,'一日一庄子',309,264,53,'2f4c44','serif',620,15)
+ln(im,143,336,844,336,'a98158',2)
+text(im,'空船之喻',513,484,179,'1a3b39','brush',620,12)
+seal(im,929,518,'山木',53)
+text(im,'为什么这一次，你生气了？',477,711,50,'34483f','serif',580,3)
+gr=cv2.resize(P,(1920,1080));cv2.addWeighted(im,1,cv2.merge((gr,gr,gr)),.85,-128*.85,im)
+page(im,out/'01 空船之喻.jpg')
+z=Image.new('RGB',(1176,480),'#f3ecdd')
+for p,sz,pos in [(vert/'01 空船之喻.jpg',(360,480),(0,0)),(out/'01 空船之喻.jpg',(480,270),(369,100)),(out/'一日一庄子·合集.jpg',(316,316),(858,75))]:z.paste(Image.open(p).resize(sz,Image.Resampling.LANCZOS),pos)
+z.save('封面预览.jpg',quality=95)
+

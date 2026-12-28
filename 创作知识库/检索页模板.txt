@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>我的创作知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153e30;background:#f8f5e9;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1150px;margin:auto;padding:25px 30px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:none}header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}h1,h2,h3{font-family:STSong,SimSun,serif;margin:0}h1{font-size:32px}a{color:#16533a;text-decoration-thickness:1px;text-underline-offset:4px}header a:first-of-type{margin-left:auto}header a{font-size:14px}.mark{border-radius:50%;background:#184732;color:#ffe19a;font:30px/51px KaiTi;text-align:center;width:51px}
+.hero{background:#103e30;color:#ffe8aa;border-radius:15px;margin:22px 0;position:relative;overflow:hidden;padding:26px 32px}.hero:before{content:'';position:absolute;inset:0 0 0 39%;background:linear-gradient(90deg,#103e30,transparent 93%),url('../太乙金华宗旨/金绿版/成片/金绿版画面预览.jpg') right bottom/200% auto no-repeat;opacity:.32}.hero>*{position:relative}.hero h2{font-size:26px}.hero p{margin:2px 0 16px;font-size:14px;color:#ffefc4}.bar{display:flex;gap:8px;max-width:770px}input,select{border:1px solid #ddd3b0;border-radius:7px;background:#fffdf5;color:#153e30;padding:10px 14px;min-width:0}input{flex:1}select{max-width:38%}.chips{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px;font-size:14px}.chips button{border:1px solid #f9d4746e;padding:2px 12px;border-radius:20px;color:#fff4d3}.chips button:hover{background:#ffebaa;color:#183a2b}
+section{display:grid;grid-template-columns: minmax(280px,35%) 1fr;gap:20px}.list{overflow:auto;max-height:68vh;padding-right:5px}.entry{display:block;text-align:left;border-top:1px solid #ded7bc;width:100%;padding:12px}.entry:hover,.entry.active{background:#f8e9b5;border-radius:8px}.entry b{display:block;font-size:16px;font-weight:600}.entry span,.meta{font-size:13px;color:#685527}.entry small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:#576153}.count{font-size:14px;padding:0 12px 8px}article{min-width:0;background:#fffdf6;border:1px solid #e4dcc3;padding:22px 26px;border-radius:13px;align-self:start}h3{font-size:24px;line-height:1.5;overflow-wrap:anywhere}.tools{display:flex;gap:15px;flex-wrap:wrap;align-items:center;font-size:14px;margin:14px 0 0}.primary{color:#ffedb4;background:#16452e;border-radius:7px;padding:6px 15px}.copy{border:1px solid #aa9057;border-radius:7px;padding:5px 14px}pre{font:17px/1.9 "Microsoft YaHei",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0}mark{background:#ffdf85;color:#173b26}video{width:100%;margin-top:14px;max-height:400px;background:#102e26}footer{font-size:13px;color:#685527;margin-top:22px}#more{display:block;margin:auto;color:#815304}#more[hidden],video[hidden]{display:none}button:focus-visible{outline:2px solid #bd8820}
+@media(max-width:750px){main{padding:14px}header a:first-of-type{margin-left:0}header{gap:9px}h1{font-size:24px}.hero{padding:16px}.hero h2{font-size:21px}section{grid-template-columns:1fr;gap:14px}.list{max-height:27vh}article{padding:18px}input,select{padding:9px;font-size:14px}.mark{width:40px;line-height:40px}}
+#rel a{font-size:14px;color:#754f18}#rel:empty{display:none}#rel a:hover{color:#143e30}
+#body b{display:inline-block;padding:2px 11px;color:#174736;background:#e6eddf;border-radius:5px;font-size:15px}
+#body b[data-type="参考白话"]{background:#f6e9c5;color:#6e4a1f}
+@media(max-width:1050px){header a:first-of-type{margin-left:0}}
+</style>
+<main><header><div class="mark">集</div><h1>我的创作知识库</h1><a href="#zhuangzi" id="zzbook">庄子原文</a><a href="#zztopics" id="zztopics">庄子选题</a><a href="#dao" id="dao">道家原著</a><a href="#classics" id="library">经络典籍</a><a href="00 从这里开始.md">使用说明</a><a href="06 模板与流程/">创作模板</a><a href="07 发布与复盘/">发布复盘</a></header>
+<div class="hero"><h2>从一句原文，找到下一个故事</h2><p id="stats"></p><div class="bar"><input id="find" type="search" placeholder="查原文、白话、人物或项目" aria-label="搜索"><select id="cat" aria-label="按资料筛选"><option value="">所有资料</option></select></div>
+<div class="chips">试着查 <button>空船之喻</button><button>无用之木</button><button>濠梁之上</button><button>九针十二原</button><button>肺出于少商</button><button>不留一物</button><button>天心</button><button>三种试稿</button><button>人物与场景</button><button>给AI的任务单</button></div></div>
+<section><aside><div class="count" id="count"></div><div class="list" id="list"></div><button id="more">继续显示</button></aside>
+<article><div id="meta" class="meta"></div><h3 id="title"></h3><div class="tools" id="tools"><button class="primary" id="play">从这里播放</button><button class="copy" id="copy">复制这条资料</button><button class="copy" id="edition" hidden>简体辅助阅读</button><a id="origin" target="_blank" rel="noopener" hidden>核对底本</a><a id="facsimile" hidden target="_blank" rel="noopener">翻阅影印</a><a id="doc" target="_blank">打开原笔记</a></div><div class="tools" id="rel" style="margin-top:8px;gap:6px 15px"></div><video controls hidden id="movie" playsinline></video><div class="meta" id="warning" style="margin-top:12px" hidden></div><pre id="body"></pre></article></section>
+<footer>仅在本机检索 · 更新笔记后运行「刷新索引.py」并重新打开此页。原文、白话与讲读补充分开标记。古籍内容供文化阅读。</footer></main>
+<script>
+const variants=/*VARIANTS*/;
+const simple=s=>s.replace(/[\u3400-\u9fff\uf900-\ufaff]/g,c=>variants[c]||c);
+let simplified=false;
+const rows=/*RECORDS*/;
+const $=id=>document.getElementById(id),fs=$('find'),cat=$('cat'),list=$('list'),mov=$('movie');
+let hits=[],terms=[],current,limit=35;
+const key=r=>r.cat+' · '+r.group;
+const parts=rows.filter(r=>r.title.endsWith('　正文')&&'time'in r);
+const classics=rows.filter(r=>r.book);
+const searchable=new Map(classics.map(r=>[r,simple(r.body)]));
+$('stats').textContent=rows.filter(r=>r.video&&!r.sample).length+' 个视频片段　·　'+classics.filter(r=>r.original).length+' 条道家原著（含庄子 '+rows.filter(r=>r.book==='庄子').length+' 段）　·　'+rows.filter(r=>r.cat==='庄子寓言选题').length+' 条庄子选题　·　'+classics.filter(r=>!r.original).length+' 条经络典籍　·　'+rows.filter(r=>!r.book&&!('time'in r)).length+' 份笔记';
+for(const v of new Set(rows.map(r=>r.cat)))cat.add(new Option(['性命圭旨','太乙金华宗旨'].includes(v)?v+' · 讲读':v,v));
+for(const book of new Set(classics.map(r=>r.book)))cat.add(new Option('　'+book+(classics.some(r=>r.book===book&&r.original)?' · 原著':''),'book:'+book));
+const refs=new Map(rows.filter(r=>r.anchor).map(r=>[r.anchor,r]));
+const zzAlias=s=>simple(s).toLowerCase().replace(/鴈/g,'雁').replace(/劒/g,'剑').replace(/鼔/g,'鼓').replace(/覩/g,'睹').replace(/眞/g,'真').replace(/衞/g,'卫').replace(/爲/g,'为').replace(/於/g,'于').replace(/兦/g,'亡').replace(/蜋/g,'螂');
+function zlinks(r){
+ const wrap=$('rel');wrap.replaceChildren();if(!r?.ref)return;
+ const add=(addr,label)=>{const a=document.createElement('a');a.href=addr;a.textContent=label;if(addr.startsWith('https:')){a.target='_blank';a.rel='noopener'}wrap.append(a)};
+ const go=(addr,label)=>{if(refs.has(addr)&&r.anchor!==addr)add('#'+addr,label)};
+ go('zz-'+r.ref,'原文与白话');go('idea-'+r.ref,'看选题');
+ if(r.ref==='04-04'||r.ref==='04-07'){go('script-02','第 2 集剧本');go(r.ref==='04-04'?'zz-04-07':'zz-04-04',r.ref==='04-04'?'核对篇末引文':'回到栎社树')}
+ if(r.ref==='20-02'){go('script-01','第 1 集剧本');add('#zzfilm','分段播放')}
+ if(r.translation)add(r.translation,'白话来源');
+ if(r.book==='庄子'){
+  const [ch,no]=r.ref.split('-');const next=delta=>'zz-'+ch+'-'+String(+no+delta).padStart(2,'0');
+  go(next(-1),'上一段');go(next(1),'下一段');
+ }
+}
+const esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,'\\$&');
+function view(r){
+ zlinks(r);current=r;mov.pause();mov.removeAttribute('src');mov.load();mov.hidden=true;
+ $('body').replaceChildren();$('tools').hidden=!r;$('tools').style.display=r?'flex':'none';$('copy').textContent='复制这条资料';
+ $('meta').textContent=r?key(r):'';$('title').textContent=r?r.title:'没找到相关资料，换个短词试试';
+ $('warning').hidden=$('origin').hidden=$('edition').hidden=!r?.book;
+ $('facsimile').hidden=!r?.pdf;
+ if(!r)return;
+ if(r.pdf){$('facsimile').href=r.pdf;$('facsimile').textContent='影印参照 · 第 '+r.pdf.split('=').pop()+' 页'}
+ $('doc').textContent=r.original?'打开全书':r.book?'打开本卷':'打开原笔记';
+ if(r.book){
+  $('title').textContent=simplified?r.title:r.rawtitle;
+  $('warning').textContent=(r.book==='针灸大成'?'此电子本校订不足，仅供查找线索。':'')+(simplified?'简体自动转换，引用前请核对底本。':'维基文库底本文字，古代医籍供文化阅读。');
+  if(r.original){
+   $('edition').hidden=!r.traditional;
+   $('warning').textContent=r.traditional?'维基文库十三章本 · CC BY-SA 4.0'+(simplified?' · 简体辅助阅读，引用请核对底本。':' · 底本文字。'):'殆知阁简体电子本 · 影印参照定位至相应图篇或所属口诀，版本用字可能不同。';
+  }
+  if(r.book==='庄子'){
+   $('doc').textContent='打开本篇';
+   $('warning').textContent='原文据维基文库贡献者整理本 · CC BY-SA 4.0。参考白话据 NiuTrans 汇编，个别句读或有出入。'+(simplified?' 简体为辅助转换。':'');
+  }
+  $('origin').href=r.source;$('origin').hidden=!r.source;
+  $('edition').textContent=simplified?'查看底本文字':'简体辅助阅读';
+ }
+ $('play').textContent=r.sample?'播放空船故事 · 00:26':'从这里播放';
+ $('play').hidden=!r.video;$('doc').href=r.doc;
+ const body=r.original&&r.traditional&&simplified?r.body.replace(/[\u3400-\u9fff]/g,c=>c==='乾'?c:simple(c)):r.book&&simplified&&!r.original?searchable.get(r):r.body;
+ const target=r.ref?zzAlias(body):r.book?searchable.get(r):body;
+ let pos=0;
+ if(terms.length){
+  const rx=new RegExp(terms.map(t=>esc(r.ref?zzAlias(t):r.book?simple(t):t)).join('|'),'gi');
+  for(const m of target.matchAll(rx)){
+   $('body').append(body.slice(pos,m.index));pos=m.index+m[0].length;
+   const mark=document.createElement('mark');mark.textContent=body.slice(m.index,pos);$('body').append(mark);
+  }
+ }
+ $('body').append(body.slice(pos));
+ if(r.ref){
+  for(const node of Array.from($('body').childNodes)){
+   if(node.nodeType!==3)continue;
+   const bits=node.textContent.split(/^(原文|参考白话|编者按|选题|故事提要|哲理解读|生活场景|口播开头|改编核对|口播正文|片尾题字|出处与改编)(?=\n|　|$)/gm);
+   if(bits.length>1)node.replaceWith(...bits.map((s,i)=>{if(i%2===0)return s;const b=document.createElement('b');b.textContent=s;b.dataset.type=s;return b}));
+  }
+ }
+}
+function display(){
+ list.replaceChildren();$('count').textContent='找到 '+hits.length+' 条资料';$('more').hidden=hits.length<=limit;
+ for(let r of hits.slice(0,limit)){
+  let b=document.createElement('button');b.className='entry'+(current===r?' active':'');
+  for(const [tag,s] of [['span',key(r)],['b',r.title.replace(/^[A-Z]{2}-\d+-\d+\s/,'')],['small',r.body.replace(/\s+/g,' ').slice(0,55)]]){
+   let el=document.createElement(tag);el.textContent=s;b.append(el)}
+  b.onclick=()=>{list.querySelector('.active')?.classList.remove('active');b.classList.add('active');view(r)};list.append(b)
+ }
+}
+function search(){
+ terms=fs.value.trim().toLowerCase().split(/\s+/).filter(Boolean);limit=35;
+ const normalized=terms.map(simple);
+ hits=rows.filter(r=>!cat.value||cat.value===r.cat||cat.value==='book:'+r.book).filter(r=>{
+   if(r.ref){
+    if(!terms.length)return true;
+    const name=zzAlias(key(r)+' '+r.title+' '+r.body+' '+(r.ref==='02-13'?'庄周梦蝶 梦为蝴蝶':'')+(r.ref==='07-06'?'混沌凿窍':'')+(r.ref==='20-02'?'虚舟 空舟 空船之喻':''));
+    return terms.every(t=>name.includes(zzAlias(t)));
+   }
+   if(r.book){const name=simple(key(r)+' '+r.title+(r.book==='性命圭旨'?' 性命双修万神圭旨':'')+(r.title.includes('百曰筑基')?' 百日筑基':''));return normalized.every(t=>name.includes(t)||searchable.get(r).includes(t))}
+   const s=(key(r)+' '+r.title+' '+r.body).toLowerCase();return terms.every(t=>s.includes(t))
+ });
+ if(terms.length){let score=r=>(r.ref&&r.book==='庄子'&&terms.every(t=>zzAlias(r.title+' '+r.body.split('参考白话')[0]).includes(zzAlias(t)))?16:0)+terms.reduce((n,t)=>n+((r.book?simple(r.title):r.title).toLowerCase().includes(r.book?simple(t):t)?10:r.book&&r.book.includes(simple(t))?8:r.body.split('白话讲读')[0].includes(t)&&r.video?5:0),0);hits.sort((a,b)=>score(b)-score(a))}
+ view(hits[0]);display();list.scrollTop=0;
+}
+fs.oninput=cat.onchange=search;$('more').onclick=()=>{limit+=35;display()};
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{cat.value='';fs.value=b.textContent;search()});
+$('play').onclick=()=>{let r=current;mov.hidden=false;mov.src=r.video+'#t='+r.time;mov.onloadedmetadata=()=>{mov.currentTime=r.time;mov.play().catch(()=>{})};mov.play().catch(()=>{})};
+$('copy').onclick=async()=>{let s=key(current)+'\n'+$('title').textContent+'\n'+$('body').textContent+(current.book==='庄子'?'\n\n原文 · 维基文库贡献者 CC BY-SA 4.0'+(simplified?'（自动转简）':'')+'\n'+current.source+'\n参考白话 · NiuTrans 汇编，原来源见\n'+current.translation:current.original&&!current.traditional?'\n\n殆知阁 · 《性命双修万神圭旨》\n'+current.source:current.book?'\n\n维基文库贡献者 · CC BY-SA 4.0'+(simplified?' · 自动转简':'')+'\n'+current.source:'');try{await navigator.clipboard.writeText(s);$('copy').textContent='已复制'}catch{let tx=document.createElement('textarea');tx.value=s;document.body.append(tx);tx.select();let ok=document.execCommand('copy');tx.remove();$('copy').textContent=ok?'已复制':'请手动选择正文复制'}};
+$('edition').onclick=()=>{simplified=!simplified;view(current)};
+const libraries={'#zhuangzi':'book:庄子','#zztopics':'庄子寓言选题','#zzfilm':'一日一庄子片段','#classics':'经络典籍','#dao':'道家原著','#taiyi':'book:太乙金华宗旨','#xingming':'book:性命圭旨'};
+function openLibrary(hash){
+ const target=refs.get(hash.slice(1));
+ cat.value=target?(target.book?'book:'+target.book:target.cat):libraries[hash]||'';fs.value='';search();
+ if(target){
+  if(target.book)hits=hits.filter(r=>r.group===target.group);
+  limit=Math.max(35,hits.indexOf(target)+1);view(target);display();
+  const chosen=list.querySelector('.active');if(chosen)list.scrollTop=Math.max(0,chosen.offsetTop-list.offsetTop-35);
+ }
+}
+for(const id of ['library','dao','zzbook','zztopics'])$(id).onclick=()=>openLibrary($(id).hash);
+window.addEventListener('hashchange',()=>openLibrary(location.hash));
+if(libraries[location.hash]||refs.has(location.hash.slice(1)))openLibrary(location.hash);else search();
+</script></html>

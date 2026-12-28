@@ -1,0 +1,23 @@
+import 画台 as g
+from 画台 import *
+import shutil
+folder=P(str(out)+'·穴名拟景图')
+shutil.copy2(next(folder.glob('01_*.png')),out/'01 手太阴肺经·竖封面.png')
+s=sk.Surface(1920,1080);g.C=s.getCanvas();g.C.scale(2,2)
+g.C.clear(col(paper))
+pic(28,480,270,2.68)
+a=Image.open(next(folder.glob('B_*.png'))).convert('RGBA')
+a.thumbnail((848,1080))
+g.C.drawImageRect(sk.Image.fromarray(np.array(a),colorType=sk.ColorType.kRGBA_8888_ColorType),sk.Rect.MakeXYWH(960-a.width*.5,0,a.width*.5,a.height*.5),sample)
+box(0,0,700,540,grad(547,0,700,0,'F9F2E4',1,0))
+seal(79,100,'经络',15);txt(113,100,'经 络 就 在 身 边',20,ink,'k',1,-1,.33)
+txt(463,100,'第 01 期',17,red,'f',1,-1,.38)
+ln(67,138,531,138,brown,.93,.52)
+txt(60,217,'手太阴肺经',86,ink,'k',1,-1,2.4)
+txt(72,326,'肺气通于鼻，',38,ink,'k',1,-1,1.12)
+txt(72,388,'为什么鼻旁没有肺经穴？',39,red,'k',1,-1,1.22)
+ln(75,452,134,452,red,2)
+txt(155,452,'穴名拟景图   ·   非取穴定位图',14,ink,'f',1,-1)
+b=Image.fromarray(s.makeImageSnapshot().toarray(colorType=sk.ColorType.kRGBA_8888_ColorType)).convert('RGB')
+b.save(out/'01 手太阴肺经·横封面.jpg',quality=96,subsampling=0)
+b.resize((784,441),Image.Resampling.LANCZOS).save(d/'横.jpg',quality=92)

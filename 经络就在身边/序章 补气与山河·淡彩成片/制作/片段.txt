@@ -1,0 +1,4 @@
+file '段落1.mp4'
+file '段落2.mp4'
+file '段落3.mp4'
+file '段落4.mp4'

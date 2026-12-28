@@ -1,0 +1,257 @@
+00:03.734  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+missed 0 []
+objects, node count 58 478
+engine GPU
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+19:15:28 | INFO: Starting glTF 2.0 export
+19:15:28 | INFO: Extracting primitive: Cylinder.001
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: Cylinder.002
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: Cylinder
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: Sphere
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: Sphere.001
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 立像 · 全身体表
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 大腿前内 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 大腿前内 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 头顶两侧 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 头顶两侧 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 耳前 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 耳前 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 肩胛 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 肩胛 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胁肋横支 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胁肋横支 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 背侧内列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 背侧内列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 背侧外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 背侧外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸肩至拇指 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸肩至拇指 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸腹中列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸腹中列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸腹中线
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸腹外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胸腹外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 腕横纹 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 腕横纹 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 臂内至掌心 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 臂内至掌心 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 足背内列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 足背内列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 足背外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 足背外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颈侧至锁骨 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颈侧至锁骨 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 额侧 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 额侧 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颞前 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颞前 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颧颊 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 颧颊 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 髋腿外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 髋腿外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 大腿前内 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 大腿前内 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 头顶两侧 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 头顶两侧 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 头顶部
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 耳前 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 耳前 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 肩胛 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 肩胛 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 肩臂外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 肩臂外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胁肋 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胁肋 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胁肋横支 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胁肋横支 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背侧内列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背侧内列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背侧外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背侧外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背肩至手 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 背肩至手 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸肩至拇指 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸肩至拇指 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹中列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹中列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹中线
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹内列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹内列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 胸腹外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 脊柱中线
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 臂内至掌心 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 臂内至掌心 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背中列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背中列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背内列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背内列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 足背外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颈侧至锁骨 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颈侧至锁骨 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颊下 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颊下 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 额侧 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 额侧 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 额正中
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 额角 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 额角 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颞前 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颞前 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颧颊 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 颧颊 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 髋腿外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 髋腿外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 髋至胫前 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 金珠 · 髋至胫前 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 头顶部
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 肩臂外列 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 肩臂外列 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胁肋 · 右
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 胁肋 · 左
+19:15:29 | INFO: Primitives created: 1
+19:15:29 | INFO: Extracting primitive: 背肩至手 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 背肩至手 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 胸腹内列 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 胸腹内列 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 脊柱中线
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 足背中列 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 足背中列 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 颊下 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 颊下 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 额正中
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 额角 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 额角 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 髋至胫前 · 右
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Extracting primitive: 髋至胫前 · 左
+19:15:30 | INFO: Primitives created: 1
+19:15:30 | INFO: Finished glTF 2.0 export in 1.17156982421875 s
+00:38.438  render           | Saved: 'D:\wxl\视频分析\经络就在身边\象牙白·全身经络人偶\象牙白·全身.png'
+00:55.688  render           | Saved: 'D:\wxl\视频分析\经络就在身边\象牙白·全身经络人偶\制作\背面.png'
+01:10.922  render           | Saved: 'D:\wxl\视频分析\经络就在身边\象牙白·全身经络人偶\制作\胸肩.png'
+01:24.063  render           | Saved: 'D:\wxl\视频分析\经络就在身边\象牙白·全身经络人偶\制作\正面.png'
+
+Info: Saved as "象牙白·经络人偶.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

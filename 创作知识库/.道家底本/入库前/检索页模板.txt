@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>我的创作知识库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153e30;background:#f8f5e9;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1150px;margin:auto;padding:25px 30px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:none}header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}h1,h2,h3{font-family:STSong,SimSun,serif;margin:0}h1{font-size:32px}a{color:#16533a;text-decoration-thickness:1px;text-underline-offset:4px}header a:first-of-type{margin-left:auto}header a{font-size:14px}.mark{border-radius:50%;background:#184732;color:#ffe19a;font:30px/51px KaiTi;text-align:center;width:51px}
+.hero{background:#103e30;color:#ffe8aa;border-radius:15px;margin:22px 0;position:relative;overflow:hidden;padding:26px 32px}.hero:before{content:'';position:absolute;inset:0 0 0 39%;background:linear-gradient(90deg,#103e30,transparent 93%),url('../太乙金华宗旨/金绿版/成片/金绿版画面预览.jpg') right bottom/200% auto no-repeat;opacity:.32}.hero>*{position:relative}.hero h2{font-size:26px}.hero p{margin:2px 0 16px;font-size:14px;color:#ffefc4}.bar{display:flex;gap:8px;max-width:770px}input,select{border:1px solid #ddd3b0;border-radius:7px;background:#fffdf5;color:#153e30;padding:10px 14px;min-width:0}input{flex:1}select{max-width:38%}.chips{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px;font-size:14px}.chips button{border:1px solid #f9d4746e;padding:2px 12px;border-radius:20px;color:#fff4d3}.chips button:hover{background:#ffebaa;color:#183a2b}
+section{display:grid;grid-template-columns: minmax(280px,35%) 1fr;gap:20px}.list{overflow:auto;max-height:68vh;padding-right:5px}.entry{display:block;text-align:left;border-top:1px solid #ded7bc;width:100%;padding:12px}.entry:hover,.entry.active{background:#f8e9b5;border-radius:8px}.entry b{display:block;font-size:16px;font-weight:600}.entry span,.meta{font-size:13px;color:#685527}.entry small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:#576153}.count{font-size:14px;padding:0 12px 8px}article{min-width:0;background:#fffdf6;border:1px solid #e4dcc3;padding:22px 26px;border-radius:13px;align-self:start}h3{font-size:24px;line-height:1.5;overflow-wrap:anywhere}.tools{display:flex;gap:15px;flex-wrap:wrap;align-items:center;font-size:14px;margin:14px 0 0}.primary{color:#ffedb4;background:#16452e;border-radius:7px;padding:6px 15px}.copy{border:1px solid #aa9057;border-radius:7px;padding:5px 14px}pre{font:17px/1.9 "Microsoft YaHei",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0}mark{background:#ffdf85;color:#173b26}video{width:100%;margin-top:14px;max-height:400px;background:#102e26}footer{font-size:13px;color:#685527;margin-top:22px}#more{display:block;margin:auto;color:#815304}#more[hidden],video[hidden]{display:none}button:focus-visible{outline:2px solid #bd8820}
+@media(max-width:750px){main{padding:14px}header a:first-of-type{margin-left:0}header{gap:9px}h1{font-size:24px}.hero{padding:16px}.hero h2{font-size:21px}section{grid-template-columns:1fr;gap:14px}.list{max-height:27vh}article{padding:18px}input,select{padding:9px;font-size:14px}.mark{width:40px;line-height:40px}}
+</style>
+<main><header><div class="mark">集</div><h1>我的创作知识库</h1><a href="#classics" id="library">经络典籍</a><a href="00 从这里开始.md">使用说明</a><a href="06 模板与流程/">创作模板</a><a href="07 发布与复盘/">发布复盘</a></header>
+<div class="hero"><h2>从一句原文，找到下一个故事</h2><p id="stats"></p><div class="bar"><input id="find" type="search" placeholder="查原文、白话、人物或项目" aria-label="搜索"><select id="cat" aria-label="按资料筛选"><option value="">所有资料</option></select></div>
+<div class="chips">试着查 <button>九针十二原</button><button>肺出于少商</button><button>不留一物</button><button>天心</button><button>三种试稿</button><button>人物与场景</button><button>给AI的任务单</button></div></div>
+<section><aside><div class="count" id="count"></div><div class="list" id="list"></div><button id="more">继续显示</button></aside>
+<article><div id="meta" class="meta"></div><h3 id="title"></h3><div class="tools" id="tools"><button class="primary" id="play">从这里播放</button><button class="copy" id="copy">复制这条资料</button><button class="copy" id="edition" hidden>简体辅助阅读</button><a id="origin" target="_blank" rel="noopener" hidden>核对底本</a><a id="doc" target="_blank">打开原笔记</a></div><video controls hidden id="movie" playsinline></video><div class="meta" id="warning" style="margin-top:12px" hidden></div><pre id="body"></pre></article></section>
+<footer>仅在本机检索 · 更新笔记后运行「刷新索引.py」并重新打开此页。原文、白话与讲读补充分开标记。古籍内容供文化阅读。</footer></main>
+<script>
+const variants=/*VARIANTS*/;
+const simple=s=>s.replace(/[\u3400-\u9fff\uf900-\ufaff]/g,c=>variants[c]||c);
+let simplified=false;
+const rows=/*RECORDS*/;
+const $=id=>document.getElementById(id),fs=$('find'),cat=$('cat'),list=$('list'),mov=$('movie');
+let hits=[],terms=[],current,limit=35;
+const key=r=>r.cat+' · '+r.group;
+const parts=rows.filter(r=>r.title.endsWith('　正文')&&'time'in r);
+const classics=rows.filter(r=>r.book);
+const searchable=new Map(classics.map(r=>[r,simple(r.body)]));
+$('stats').textContent=rows.filter(r=>r.video).length+' 个视频片段　·　'+classics.length+' 条经络典籍　·　'+rows.filter(r=>!r.book&&!('time'in r)).length+' 份笔记';
+for(const v of new Set(rows.map(r=>r.cat)))cat.add(new Option(v,v));
+for(const book of new Set(classics.map(r=>r.book)))cat.add(new Option('　'+book,book));
+const esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,'\\$&');
+function view(r){
+ current=r;mov.pause();mov.removeAttribute('src');mov.load();mov.hidden=true;
+ $('body').replaceChildren();$('tools').hidden=!r;$('tools').style.display=r?'flex':'none';$('copy').textContent='复制这条资料';
+ $('meta').textContent=r?key(r):'';$('title').textContent=r?r.title:'没找到相关资料，换个短词试试';
+ $('warning').hidden=$('origin').hidden=$('edition').hidden=!r?.book;
+ if(!r)return;
+ $('doc').textContent=r.book?'打开本卷':'打开原笔记';
+ if(r.book){
+  $('title').textContent=simplified?r.title:r.rawtitle;
+  $('warning').textContent=(r.book==='针灸大成'?'此电子本校订不足，仅供查找线索。':'')+(simplified?'简体自动转换，引用前请核对底本。':'维基文库底本文字，古代医籍供文化阅读。');
+  $('origin').href=r.source;$('origin').hidden=!r.source;
+  $('edition').textContent=simplified?'查看底本文字':'简体辅助阅读';
+ }
+ $('play').hidden=!r.video;$('doc').href=r.doc;
+ const body=r.book&&simplified?searchable.get(r):r.body;
+ const target=r.book?searchable.get(r):body;
+ let pos=0;
+ if(terms.length){
+  const rx=new RegExp(terms.map(t=>esc(r.book?simple(t):t)).join('|'),'gi');
+  for(const m of target.matchAll(rx)){
+   $('body').append(body.slice(pos,m.index));pos=m.index+m[0].length;
+   const mark=document.createElement('mark');mark.textContent=body.slice(m.index,pos);$('body').append(mark);
+  }
+ }
+ $('body').append(body.slice(pos));
+}
+function display(){
+ list.replaceChildren();$('count').textContent='找到 '+hits.length+' 条资料';$('more').hidden=hits.length<=limit;
+ for(let r of hits.slice(0,limit)){
+  let b=document.createElement('button');b.className='entry'+(current===r?' active':'');
+  for(const [tag,s] of [['span',key(r)],['b',r.title.replace(/^[A-Z]{2}-\d+-\d+\s/,'')],['small',r.body.replace(/\s+/g,' ').slice(0,55)]]){
+   let el=document.createElement(tag);el.textContent=s;b.append(el)}
+  b.onclick=()=>{list.querySelector('.active')?.classList.remove('active');b.classList.add('active');view(r)};list.append(b)
+ }
+}
+function search(){
+ terms=fs.value.trim().toLowerCase().split(/\s+/).filter(Boolean);limit=35;
+ const normalized=terms.map(simple);
+ hits=rows.filter(r=>!cat.value||cat.value===r.cat||cat.value===r.book).filter(r=>{
+   if(r.book){const name=key(r)+' '+r.title;return normalized.every(t=>name.includes(t)||searchable.get(r).includes(t))}
+   const s=(key(r)+' '+r.title+' '+r.body).toLowerCase();return terms.every(t=>s.includes(t))
+ });
+ if(terms.length){let score=r=>terms.reduce((n,t)=>n+(r.title.toLowerCase().includes(r.book?simple(t):t)?10:r.book&&r.book.includes(simple(t))?8:r.body.split('白话讲读')[0].includes(t)&&r.video?5:0),0);hits.sort((a,b)=>score(b)-score(a))}
+ view(hits[0]);display();list.scrollTop=0;
+}
+fs.oninput=cat.onchange=search;$('more').onclick=()=>{limit+=35;display()};
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{cat.value='';fs.value=b.textContent;search()});
+$('play').onclick=()=>{let r=current;mov.hidden=false;mov.src=r.video+'#t='+r.time;mov.onloadedmetadata=()=>{mov.currentTime=r.time;mov.play().catch(()=>{})};mov.play().catch(()=>{})};
+$('copy').onclick=async()=>{let s=key(current)+'\n'+$('title').textContent+'\n'+$('body').textContent+(current.book?'\n\n维基文库贡献者 · CC BY-SA 4.0'+(simplified?' · 自动转简':'')+'\n'+current.source:'');try{await navigator.clipboard.writeText(s);$('copy').textContent='已复制'}catch{let tx=document.createElement('textarea');tx.value=s;document.body.append(tx);tx.select();let ok=document.execCommand('copy');tx.remove();$('copy').textContent=ok?'已复制':'请手动选择正文复制'}};
+$('edition').onclick=()=>{simplified=!simplified;view(current)};
+function openLibrary(){cat.value='经络典籍';fs.value='';search()}
+$('library').onclick=openLibrary;
+if(location.hash==='#classics')openLibrary();else search();
+</script></html>

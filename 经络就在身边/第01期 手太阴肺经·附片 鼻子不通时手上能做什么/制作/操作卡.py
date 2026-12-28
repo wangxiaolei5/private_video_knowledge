@@ -1,0 +1,22 @@
+from 短片 import *
+buf=np.empty((1920,1080,4),np.uint8)
+surf=sk.Surface(buf,sk.ColorType.kBGRA_8888_ColorType,sk.AlphaType.kPremul_AlphaType)
+g.C=surf.getCanvas();g.C.scale(3,3);pic(28);box(0,0,360,640,paper,.67);header()
+txt(180,88,'鼻子不通时，手上能做什么？',23,ink,b=.83)
+txt(180,137,'孕妇、儿童、服用抗凝药者，',14,rust,'b')
+txt(180,161,'皮肤破损或正在出血者，请勿自行按揉。',14,rust,'b')
+for j,(title,p,q,f,n,x,y,k) in enumerate([('迎香','鼻翼外缘旁的鼻唇沟','两侧用食指指腹轻轻打圈','30–60 秒',2,170,182,1.07),('合谷','手背第二掌骨中点靠拇指侧','用另一手的拇指轻按','30 秒',35,166,337,.83)]):
+ Y=261+j*148
+ ln(23,Y-73,337,Y-73,brown,.56,.62)
+ disc(n,x,y,k,81,Y,52);pt(81,Y,1,3.6)
+ txt(154,Y-39,title,24,ink,align=-1,b=.78)
+ txt(154,Y-6,p,13.35,ink,'r',align=-1)
+ txt(154,Y+17,q,13.35,ink,'r',align=-1)
+ txt(154,Y+44,f,17,rust,'b',align=-1)
+ln(23,482,337,482,brown,.56,.62)
+txt(180,512,'以不痛为准，别掐出红印',20,rust,b=.55)
+txt(180,546,'如症状加重、出血或脸胀发热，停止并及时就医',13,ink,'r')
+txt(180,570,'突然闻不到气味，也应尽快就医',13,ink,'r')
+txt(180,607,'位置示意   ·   效果因人而异   ·   不能代替诊疗',12,rust,'r')
+Image.fromarray(cv2.cvtColor(buf,cv2.COLOR_BGRA2RGB)).save(out/'操作卡.jpg',quality=96,subsampling=0)
+Image.open(out/'操作卡.jpg').resize((360,640)).save(d/'卡样.jpg',quality=94)

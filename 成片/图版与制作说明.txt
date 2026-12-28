@@ -1,0 +1,183 @@
+﻿《性命圭旨》全书白话讲读
+元亨利贞四集　共十二讲
+
+打开“性命圭旨·全书讲读.html”即可边看边读。也可以直接用播放器打开任一 MP4。全部视频已带简体中文字幕。独立 SRT 用于剪辑或检索，无须再加载。移动播放页时请连同视频和封面一起移动，保留文件名。
+
+篇目与时长
+
+01 元集·大道与性命　23:43　52 段
+02 元集·死生与邪正　23:47　48 段
+03 元集·一圆与万象　29:37　56 段
+04 亨集·涵养本原　34:03　83 段
+05 亨集·安神祖窍　26:31　60 段
+06 亨集·蛰藏气穴　32:26　70 段
+07 利集·天人合发　26:29　72 段
+08 利集·去矿留金　25:42　62 段
+09 利集·灵丹入鼎　18:08　45 段
+10 贞集·出离苦海　21:27　59 段
+11 贞集·端拱冥心　20:35　51 段
+12 贞集·超出三界　17:29　43 段
+
+合计 4:59:57　各集单独显示的时长按秒四舍五入。
+
+文字与版次
+
+正文按《性命双修万神圭旨》元、亨、利、贞四集编排，从《大道说》至第九节末偈。未收入卷首序跋。书中传统说法沿用原书的叙述视角，涉及生死、胎息、丹药、周天和神异变化等内容，供文献阅读。请勿照做危险动作或以此替代诊疗。
+
+白话依段意译，合并了部分同义引文、重复段落与连续列举，部分长段拆开讲述。各集引子和短标题是新写的。对照稿采用殆知阁简体电子底本，保留底本用字，个别讹脱和异文需参考影像。第二讲《死生说》有重文。原书对后世典籍的称引和人物故事不等于已经核实的史实。
+https://github.com/daizhige-org/daizhigev20/blob/data/道藏/藏外/性命圭旨.md
+
+书页为柏林国家图书馆藏《性命圭旨》一山房刻本，馆藏号 Libri sin. 338，数字标识 PPN3303598630。影片中选取部分插图和书页，做了裁切、提亮和调色，作为图版参照。图版与电子底本属于不同版本，未逐字校勘。
+https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3303598630&PHYSID=PHYS_0007
+https://content.staatsbibliothek-berlin.de/dc/3303598630/manifest
+
+声音与画面
+
+中文普通话男声由 Microsoft Edge 语音 Yunxi 合成，按词边界制作字幕。片中乐曲按五声音阶创作，以程序合成拨弦、箫与磬的音色，未使用现成歌曲、古曲录音或真人演奏。
+题字使用马善政毛笔楷书，正文使用思源宋体系列的 Noto Serif SC 与微软雅黑。
+全片为 1920 × 1080 横屏，H.264 视频、AAC 立体声。包含山水镜头、书页、图说和动态文字，画作经过裁切与调色。
+
+山水画来源
+
+The Cleveland Museum of Art, Open Access, CC0
+https://www.clevelandart.org/open-access
+
+春景圖　Spring Landscape
+Kuncan (Chinese, 1612–c. 1673)　1966.367
+https://clevelandart.org/art/1966.367
+
+仿倪瓚設色山水圖　Landscape after Ni Zan
+Wang Yuanqi (Chinese, 1642–1715)　1954.583
+https://clevelandart.org/art/1954.583
+
+　Paintings after Ancient Masters: Landscape in the Style of Ni Zan
+Chen Hongshou (Chinese, 1598/99–1652)　1979.27.1.10
+https://clevelandart.org/art/1979.27.1.10
+
+　Landscape Album in Various Styles: The Stream of Wuling
+Zha Shibiao (Chinese, 1615–1698)　1955.37.4
+https://clevelandart.org/art/1955.37.4
+
+四季山水圖冊　Landscape Album in Various Styles: Landscape after Mi Fei
+Zha Shibiao (Chinese, 1615–1698)　1955.37.8
+https://clevelandart.org/art/1955.37.8
+
+　River Landscape
+Min Zhen (Chinese, 1730–after 1788)　1985.71.8
+https://clevelandart.org/art/1985.71.8
+
+四季山水圖冊　Landscape Album in Various Styles: Spring Plowing
+Zha Shibiao (Chinese, 1615–1698)　1955.37.2
+https://clevelandart.org/art/1955.37.2
+
+　Landscape Album in Various Styles: Pleasure in a Mountain Brook
+Zha Shibiao (Chinese, 1615–1698)　1955.37.9
+https://clevelandart.org/art/1955.37.9
+
+　Landscape Album in Various Styles: Traveling in Autumn Mountains
+Zha Shibiao (Chinese, 1615–1698)　1955.37.6
+https://clevelandart.org/art/1955.37.6
+
+　Landscape in the Manner of Ma Yuan
+Min Zhen (Chinese, 1730–after 1788)　1985.71.3
+https://clevelandart.org/art/1985.71.3
+
+山水圖冊　Album of Seasonal Landscapes, Leaf A (previous leaf 4)
+Xiao Yuncong (Chinese, 1596–1673)　1955.302.4
+https://clevelandart.org/art/1955.302.4
+
+四季山水圖冊　Landscape Album in Various Styles: Landscape after Ni Zan
+Zha Shibiao (Chinese, 1615–1698)　1955.37.1
+https://clevelandart.org/art/1955.37.1
+
+　Landscape Album in Various Styles: Landscape after Wu Zhen
+Zha Shibiao (Chinese, 1615–1698)　1955.37.10
+https://clevelandart.org/art/1955.37.10
+
+溪山無盡　Streams and Mountains without End
+　1953.126
+https://clevelandart.org/art/1953.126
+
+　Landscape Album in Various Styles: Snowy Landscape
+Zha Shibiao (Chinese, 1615–1698)　1955.37.11
+https://clevelandart.org/art/1955.37.11
+
+　Landscape Album in Various Styles: Landscape with Artist on a Bridge
+Zha Shibiao (Chinese, 1615–1698)　1955.37.7
+https://clevelandart.org/art/1955.37.7
+
+　Landscape Album in Various Styles: Shibiao Waiting for the Moon
+Zha Shibiao (Chinese, 1615–1698)　1955.37.12
+https://clevelandart.org/art/1955.37.12
+
+　Landscape Album in Various Styles: Boating in Spring Water
+Zha Shibiao (Chinese, 1615–1698)　1955.37.3
+https://clevelandart.org/art/1955.37.3
+
+　Landscape Album in Various Styles: Scenery of Mt. Changbai after Huang Gongwang
+Zha Shibiao (Chinese, 1615–1698)　1955.37.5
+https://clevelandart.org/art/1955.37.5
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.10
+https://clevelandart.org/art/1962.157.10
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.1
+https://clevelandart.org/art/1962.157.1
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.4
+https://clevelandart.org/art/1962.157.4
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.8
+https://clevelandart.org/art/1962.157.8
+
+迎春圖　Greeting the Spring
+Wu Bin (Chinese, active c. 1591–1626)　1959.45
+https://clevelandart.org/art/1959.45
+
+平橋遠水　Water Village
+Wen Boren (Chinese, 1502–1575)　1985.370
+https://clevelandart.org/art/1985.370
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.2
+https://clevelandart.org/art/1962.157.2
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.7
+https://clevelandart.org/art/1962.157.7
+
+倣古山水圖冊　Landscapes after Various Styles of Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.9
+https://clevelandart.org/art/1962.157.9
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.6
+https://clevelandart.org/art/1962.157.6
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.3
+https://clevelandart.org/art/1962.157.3
+
+倣古山水圖冊　Landscapes in Various Styles after Old Masters
+Mei Qing (Chinese, 1623–1697)　1962.157.5
+https://clevelandart.org/art/1962.157.5
+
+　Album of Landscapes: Leaf 6
+Wang Gai (Chinese, active c. 1677–1705)　1975.64.6
+https://clevelandart.org/art/1975.64.6
+
+　Paintings after Ancient Masters: Mr. Five Willows (Wuliu), Tao Yuanming
+Chen Hongshou (Chinese, 1598/99–1652)　1979.27.2.12
+https://clevelandart.org/art/1979.27.2.12
+
+夢遊天台圖　Dream Journey to Mt. Tiantai
+Qian Du (Chinese, 1763–1844)　1975.75
+https://clevelandart.org/art/1975.75
+
+壁巖山　Mt. Biyan (Green Cliff)
+Song Xu (Chinese, 1525-c. 1606)　1998.78.4
+https://clevelandart.org/art/1998.78.4

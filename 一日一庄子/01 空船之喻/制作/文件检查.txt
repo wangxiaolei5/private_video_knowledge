@@ -1,0 +1,24 @@
+48 captions match the script, no overlaps
+End margin 3.77s
+01 空船之喻.mp4 132087476 bytes 1080x1920 2544 frames 24.0fps
+Duration: 00:01:46.00, start: 0.000000, bitrate: 9968 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 9768 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)
+Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+I:         -13.6 LUFS
+Peak:       -1.9 dBFS
+frame= 2544 fps=573 q=-0.0 Lsize=N/A time=00:01:46.00 bitrate=N/A speed=23.9x elapsed=0:00:04.43
+手机试看·空船之喻.mp4 19568855 bytes 540x960 2544 frames 24.0fps
+Duration: 00:01:46.00, start: 0.000000, bitrate: 1476 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 540x960, 1357 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 114 kb/s (default)
+Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 540x960, q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+I:         -13.6 LUFS
+Peak:       -1.8 dBFS
+frame= 2544 fps=0.0 q=-0.0 Lsize=N/A time=00:01:46.00 bitrate=N/A speed= 138x elapsed=0:00:00.76

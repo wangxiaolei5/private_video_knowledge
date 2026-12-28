@@ -1,0 +1,28 @@
+  Duration: 00:01:28.30, start: 0.000000, bitrate: 1038 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 881 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 151 kb/s (default)
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s (default)
+frame=  941 fps=0.0 q=-0.0 size=N/A time=00:00:38.40 bitrate=N/A speed=74.8x elapsed=0:00:00.51    
+frame= 1926 fps=1869 q=-0.0 size=N/A time=00:01:17.70 bitrate=N/A speed=75.4x elapsed=0:00:01.03    
+frame= 2206 fps=1867 q=-0.0 Lsize=N/A time=00:01:28.30 bitrate=N/A speed=74.7x elapsed=0:00:01.18    
+Summary:
+
+  Integrated loudness:
+    I:         -16.3 LUFS
+    Threshold: -26.5 LUFS
+
+  Loudness range:
+    LRA:         1.6 LU
+    Threshold: -36.5 LUFS
+    LRA low:   -17.3 LUFS
+    LRA high:  -15.8 LUFS
+
+  True peak:
+    Peak:       -1.5 dBFS
+[out#0/null @ 0000015d82fff480] video:913KiB audio:8272KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2206 fps=1867 q=-0.0 Lsize=N/A time=00:01:28.30 bitrate=N/A speed=74.7x elapsed=0:00:01.18    
+
+2206.0 frames / 25.0fps. Full decode and subtitle timing checks OK. 11461570 bytes.
