@@ -1,0 +1,26 @@
+﻿Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\wxl\视频分析\经络就在身边\第03期 足阳明胃经\第03期 足阳明胃经·无声字幕版.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:03:24.00, start: 0.000000, bitrate: 1672 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, 1670 kb/s, 24 fps, 24 tbr, 24k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1080x1920, q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+frame=  474 fps=0.0 q=-0.0 size=N/A time=00:00:19.75 bitrate=N/A speed=38.4x elapsed=0:00:00.51    frame= 1390 fps=1351 q=-0.0 size=N/A time=00:00:57.91 bitrate=N/A speed=56.3x elapsed=0:00:01.02    frame= 2206 fps=1432 q=-0.0 size=N/A time=00:01:31.91 bitrate=N/A speed=59.7x elapsed=0:00:01.54    frame= 2888 fps=1405 q=-0.0 size=N/A time=00:02:00.33 bitrate=N/A speed=58.5x elapsed=0:00:02.05    frame= 3649 fps=1419 q=-0.0 size=N/A time=00:02:32.04 bitrate=N/A speed=59.1x elapsed=0:00:02.57    frame= 4363 fps=1415 q=-0.0 size=N/A time=00:03:01.79 bitrate=N/A speed=58.9x elapsed=0:00:03.08    [out#0/null @ 00000138c0917f40] video:2027KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 4896 fps=1383 q=-0.0 Lsize=N/A time=00:03:24.00 bitrate=N/A speed=57.6x elapsed=0:00:03.53    

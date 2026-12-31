@@ -1,0 +1,506 @@
+{
+  "fps": 24,
+  "frames": 4896,
+  "segments": [
+    {
+      "id": 1,
+      "name": "01_清晨的疑问",
+      "start": 0,
+      "end": 19,
+      "lines": [
+        {
+          "id": 1,
+          "shot": 1,
+          "startFrame": 6,
+          "endFrame": 114,
+          "text": "早上起来，嘴里发苦。"
+        },
+        {
+          "id": 2,
+          "shot": 2,
+          "startFrame": 126,
+          "endFrame": 234,
+          "text": "额头上、脸颊上，冒了几颗痘。"
+        },
+        {
+          "id": 3,
+          "shot": 3,
+          "startFrame": 240,
+          "endFrame": 296,
+          "text": "大腿前面，一按就酸。"
+        },
+        {
+          "id": 4,
+          "shot": 3,
+          "startFrame": 296,
+          "endFrame": 360,
+          "text": "网上说，这叫“胃经堵了”？"
+        },
+        {
+          "id": 5,
+          "shot": 4,
+          "startFrame": 366,
+          "endFrame": 450,
+          "text": "我半信。翻了书。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "02_从哪儿开始",
+      "start": 19,
+      "end": 31,
+      "lines": [
+        {
+          "id": 6,
+          "shot": 5,
+          "startFrame": 456,
+          "endFrame": 536,
+          "text": "书上第一句，不是胃——胃足阳明之脉，起于鼻。"
+        },
+        {
+          "id": 7,
+          "shot": 5,
+          "startFrame": 536,
+          "endFrame": 600,
+          "text": "眼睛下面那个点，才是它第一个穴。"
+        },
+        {
+          "id": 8,
+          "shot": 6,
+          "startFrame": 606,
+          "endFrame": 738,
+          "text": "四十五个穴，念不完。挑能摸到的说。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "03_眼下到口角",
+      "start": 31,
+      "end": 42,
+      "lines": [
+        {
+          "id": 9,
+          "shot": 7,
+          "startFrame": 744,
+          "endFrame": 804,
+          "text": "承泣。就在眼球下面。"
+        },
+        {
+          "id": 10,
+          "shot": 7,
+          "startFrame": 804,
+          "endFrame": 864,
+          "text": "四白，在眶下孔处。"
+        },
+        {
+          "id": 11,
+          "shot": 8,
+          "startFrame": 864,
+          "endFrame": 961,
+          "text": "绕开鼻翼，进上齿，出来，环着嘴唇。"
+        },
+        {
+          "id": 12,
+          "shot": 8,
+          "startFrame": 961,
+          "endFrame": 1008,
+          "text": "地仓，在嘴角旁。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "04_下颌到额角",
+      "start": 42,
+      "end": 54,
+      "lines": [
+        {
+          "id": 13,
+          "shot": 9,
+          "startFrame": 1008,
+          "endFrame": 1152,
+          "text": "大迎在下颌角前；颊车，咬紧牙时腮上鼓起的那块。"
+        },
+        {
+          "id": 14,
+          "shot": 10,
+          "startFrame": 1152,
+          "endFrame": 1253,
+          "text": "下关在耳屏前面；最后一站头维，在额角发际里。"
+        },
+        {
+          "id": 15,
+          "shot": 10,
+          "startFrame": 1253,
+          "endFrame": 1296,
+          "text": "它在脸上走了小半圈。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "05_颈前与缺盆",
+      "start": 54,
+      "end": 66,
+      "lines": [
+        {
+          "id": 16,
+          "shot": 11,
+          "startFrame": 1296,
+          "endFrame": 1354,
+          "text": "可它为什么还叫胃经？"
+        },
+        {
+          "id": 17,
+          "shot": 11,
+          "startFrame": 1354,
+          "endFrame": 1440,
+          "text": "走脖子前面：人迎、水突、气舍。"
+        },
+        {
+          "id": 18,
+          "shot": 12,
+          "startFrame": 1446,
+          "endFrame": 1578,
+          "text": "再进缺盆——锁骨上窝那个坑。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "06_属胃络脾",
+      "start": 66,
+      "end": 80,
+      "lines": [
+        {
+          "id": 19,
+          "shot": 13,
+          "startFrame": 1584,
+          "endFrame": 1681,
+          "text": "到这里它才往里走：穿膈，属胃，络脾。"
+        },
+        {
+          "id": 20,
+          "shot": 13,
+          "startFrame": 1681,
+          "endFrame": 1776,
+          "text": "「属胃、络脾」，四个字，是它名字的来处。"
+        },
+        {
+          "id": 21,
+          "shot": 14,
+          "startFrame": 1782,
+          "endFrame": 1914,
+          "text": "前面那半圈脸，是它的路；胃，才是它的家。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "07_胸腹两列",
+      "start": 80,
+      "end": 98,
+      "lines": [
+        {
+          "id": 22,
+          "shot": 15,
+          "startFrame": 1920,
+          "endFrame": 2064,
+          "text": "从缺盆出来，贴着胸走一竖排：气户、库房、屋翳、膺窗、乳根。"
+        },
+        {
+          "id": 23,
+          "shot": 16,
+          "startFrame": 2064,
+          "endFrame": 2156,
+          "text": "过了乳根进肚子：不容、承满、梁门、关门、太乙、滑肉门。"
+        },
+        {
+          "id": 24,
+          "shot": 16,
+          "startFrame": 2156,
+          "endFrame": 2208,
+          "text": "都旁开两寸，一穴一寸，像门槛。"
+        },
+        {
+          "id": 25,
+          "shot": 17,
+          "startFrame": 2208,
+          "endFrame": 2352,
+          "text": "天枢在脐旁两寸。气冲，在腹股沟。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "08_腹胀与睡眠",
+      "start": 98,
+      "end": 107,
+      "lines": [
+        {
+          "id": 26,
+          "shot": 18,
+          "startFrame": 2358,
+          "endFrame": 2466,
+          "text": "胃胀的时候，发紧的正是这一片。"
+        },
+        {
+          "id": 27,
+          "shot": 19,
+          "startFrame": 2472,
+          "endFrame": 2568,
+          "text": "古人还有一句：胃不和，则卧不安。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "09_大腿与膝上",
+      "start": 107,
+      "end": 123,
+      "lines": [
+        {
+          "id": 28,
+          "shot": 20,
+          "startFrame": 2574,
+          "endFrame": 2706,
+          "text": "再往下，就是自己能摸到的地方。"
+        },
+        {
+          "id": 29,
+          "shot": 21,
+          "startFrame": 2718,
+          "endFrame": 2826,
+          "text": "髀关、伏兔，在大腿前面。"
+        },
+        {
+          "id": 30,
+          "shot": 22,
+          "startFrame": 2838,
+          "endFrame": 2946,
+          "text": "梁丘，在膝盖骨外上缘再往上两寸。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "10_从膝到踝",
+      "start": 123,
+      "end": 134,
+      "lines": [
+        {
+          "id": 31,
+          "shot": 23,
+          "startFrame": 2952,
+          "endFrame": 3026,
+          "text": "犊鼻在膝眼；足三里在膝下三寸。"
+        },
+        {
+          "id": 32,
+          "shot": 23,
+          "startFrame": 3026,
+          "endFrame": 3096,
+          "text": "上巨虚、条口、下巨虚，一路往下排。"
+        },
+        {
+          "id": 33,
+          "shot": 24,
+          "startFrame": 3096,
+          "endFrame": 3216,
+          "text": "丰隆在小腿外侧最厚的那块肉上；解溪在脚腕横纹中间。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "11_足背到第二趾",
+      "start": 134,
+      "end": 140,
+      "lines": [
+        {
+          "id": 34,
+          "shot": 25,
+          "startFrame": 3216,
+          "endFrame": 3308,
+          "text": "冲阳、陷谷、内庭，最后在第二趾外侧的厉兑收尾。"
+        },
+        {
+          "id": 35,
+          "shot": 25,
+          "startFrame": 3308,
+          "endFrame": 3360,
+          "text": "一条线，从眼睛下面，走到脚趾。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "12_中脘与经络",
+      "start": 140,
+      "end": 156,
+      "lines": [
+        {
+          "id": 36,
+          "shot": 26,
+          "startFrame": 3366,
+          "endFrame": 3474,
+          "text": "走完这一趟，有三件事得说清。"
+        },
+        {
+          "id": 37,
+          "shot": 27,
+          "startFrame": 3480,
+          "endFrame": 3600,
+          "text": "第一，中脘不在胃经上。它在任脉，肚脐正上四寸。"
+        },
+        {
+          "id": 38,
+          "shot": 28,
+          "startFrame": 3600,
+          "endFrame": 3696,
+          "text": "第二，经络不是管子，「堵」也不是解剖学里的东西。"
+        },
+        {
+          "id": 39,
+          "shot": 28,
+          "startFrame": 3696,
+          "endFrame": 3744,
+          "text": "按到酸，只说明按到了。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "13_就医提示",
+      "start": 156,
+      "end": 166,
+      "lines": [
+        {
+          "id": 40,
+          "shot": 29,
+          "startFrame": 3744,
+          "endFrame": 3864,
+          "text": "第三，口苦、长痘、反酸、腿酸，都可能另有原因。"
+        },
+        {
+          "id": 41,
+          "shot": 30,
+          "startFrame": 3864,
+          "endFrame": 3984,
+          "text": "两三天不见好，或者越来越重，去医院查。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "14_古人谈胃气",
+      "start": 166,
+      "end": 178,
+      "lines": [
+        {
+          "id": 42,
+          "shot": 31,
+          "startFrame": 3984,
+          "endFrame": 4043,
+          "text": "可它确实该被重视。"
+        },
+        {
+          "id": 43,
+          "shot": 31,
+          "startFrame": 4043,
+          "endFrame": 4128,
+          "text": "《素问》说：五脏者，皆禀气于胃。"
+        },
+        {
+          "id": 44,
+          "shot": 32,
+          "startFrame": 4134,
+          "endFrame": 4266,
+          "text": "后世说得更重：有胃气则生，无胃气则死。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "15_后天之本",
+      "start": 178,
+      "end": 190,
+      "lines": [
+        {
+          "id": 45,
+          "shot": 33,
+          "startFrame": 4272,
+          "endFrame": 4332,
+          "text": "所以脾胃被叫作后天之本。"
+        },
+        {
+          "id": 46,
+          "shot": 33,
+          "startFrame": 4332,
+          "endFrame": 4416,
+          "text": "是因为你每天吃的饭，都要从这里过。"
+        },
+        {
+          "id": 47,
+          "shot": 34,
+          "startFrame": 4416,
+          "endFrame": 4560,
+          "text": "四十五个穴，一条线，为的是一件很朴素的事：把饭化成气。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "16_回看下肢",
+      "start": 190,
+      "end": 199,
+      "lines": [
+        {
+          "id": 48,
+          "shot": 35,
+          "startFrame": 4566,
+          "endFrame": 4674,
+          "text": "我在自己腿上，把这一段摸了一遍。"
+        },
+        {
+          "id": 49,
+          "shot": 36,
+          "startFrame": 4680,
+          "endFrame": 4776,
+          "text": "从髀关到厉兑，摸得到，也摸不完。"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "17_下期预告",
+      "start": 199,
+      "end": 204,
+      "lines": [
+        {
+          "id": 50,
+          "shot": 37,
+          "startFrame": 4776,
+          "endFrame": 4803,
+          "text": "下一期讲脾经。"
+        },
+        {
+          "id": 51,
+          "shot": 37,
+          "startFrame": 4803,
+          "endFrame": 4863,
+          "text": "上一期是肺与大肠，这一期是胃与脾。"
+        },
+        {
+          "id": 52,
+          "shot": 37,
+          "startFrame": 4863,
+          "endFrame": 4894,
+          "text": "一条在外，一条在里。"
+        }
+      ]
+    }
+  ]
+}
